@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+**/.gradle/
+**/build/
+.vs/
+.idea/
+*.user
+*.suo
