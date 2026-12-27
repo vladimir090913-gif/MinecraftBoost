@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraftboost",
+  "version": "${version}",
+  "name": "Minecraft Boost",
+  "description": "Applies selected Minecraft Boost performance settings.",
+  "authors": ["Minecraft Boost"],
+  "contact": { "sources": "https://github.com/vladimir090913-gif/MinecraftBoost" },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.minecraftboost.MinecraftBoostClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
